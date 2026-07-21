@@ -1,0 +1,5 @@
+epochs,repeats,successful_repeats,mean_runtime_sec,std_runtime_sec,mean_ms_per_epoch,cpu,python,platform,rebound_mode
+100,3,3,1.2640902666666667,0.11071522294681661,12.640902666666666,"Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",3.9.13,Windows-10-10.0.26200-SP0,original
+500,3,3,10.004476633333333,4.012036102868562,20.008953266666666,"Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",3.9.13,Windows-10-10.0.26200-SP0,original
+1000,3,3,14.953970333333336,4.754370664507932,14.953970333333336,"Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",3.9.13,Windows-10-10.0.26200-SP0,original
+5000,3,3,72.81714583333333,18.137225757513527,14.563429166666666,"Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",3.9.13,Windows-10-10.0.26200-SP0,original

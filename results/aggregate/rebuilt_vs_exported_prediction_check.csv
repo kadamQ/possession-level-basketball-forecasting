@@ -1,0 +1,4 @@
+Model,MatchedRows,MeanAbsolutePredictionDifference,MaxAbsolutePredictionDifference
+Rolling logistic regression,1025,3.0060100750036814e-14,1.31117339208231e-13
+Elo-augmented rolling logistic,1025,1.2179309051800108e-14,6.961098364399732e-14
+Training-tuned Elo,1025,1.0100321663053253e-17,1.1102230246251565e-16

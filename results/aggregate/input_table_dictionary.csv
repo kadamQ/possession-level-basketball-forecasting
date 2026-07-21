@@ -1,0 +1,5 @@
+SourceTable,RepresentativeFields,Use
+individual_games_regular,"date, player, team, MIN, PTS, FGM, FGA, 3PM, 3PA, FTM, FTA, ORB, DRB, REB, AST, STL, BLK, TOV, PF",Rolling 365-day player histories and recency-weighted event-rate estimates
+player_regular_home / player_regular_away,"player, season, team, MPG, position, depth, FG%, 3P%, FT%, seasonal box-score averages","Roster construction, position and depth metadata, average minutes, fallback player information"
+team_regular,"team, season, ORB, Poss, Pace and team-level rate descriptors",Possession count and team-level rebounding/context descriptors
+schedule,"date, home team, visitor team, final points, game type","Chronological train/test definition, outcome labels, and evaluation joins"

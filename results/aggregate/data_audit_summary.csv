@@ -1,0 +1,10 @@
+Item,Rows,DistinctEntities,MinDate,MaxDate,Notes
+"schedule regular-season games, 1990-1991",1107,27,1990-11-02,1991-04-21,Training/initalization season
+"schedule regular-season games, 1991-1992",1107,27,1991-11-01,1992-04-19,Test season
+"individual_games_regular, relevant window",39511,462,1990-11-02,1992-04-19,Player-game rows supporting the rolling lookback windows
+"player_regular_home, seasons 1990-1992",824,460,,,Home player-season roster/metadata rows
+"player_regular_away, seasons 1990-1992",827,461,,,Away player-season roster/metadata rows
+"team_regular, seasons 1990-1992",54,27,,,Team-season pace/rebounding/context rows
+individual_games_regular critical NULL cells,0,,,,Count of rows with at least one missing critical input
+player_regular_home critical NULL cells,0,,,,Count of rows with at least one missing critical input
+player_regular_away critical NULL cells,0,,,,Count of rows with at least one missing critical input

@@ -1,0 +1,13 @@
+Comparison,Metric,MeanDifference,CI95Lower,CI95Upper,Interpretation
+MC + home prior minus Training-tuned Elo,Accuracy,-0.04208589511754069,-0.06871609403254975,-0.016274864376130238,MC worse; CI excludes zero
+MC + home prior minus Training-tuned Elo,Brier,0.019887792547736725,0.0113386733891553,0.028540414168628923,MC worse; CI excludes zero
+MC + home prior minus Training-tuned Elo,LogLoss,0.04686597691603399,0.026173451977525998,0.06693450851418013,MC worse; CI excludes zero
+MC + home prior minus Training-tuned Elo,AUC,-0.05370802259561062,-0.0821202876454651,-0.02582905544657342,MC worse; CI excludes zero
+MC + home prior minus Rolling logistic regression,Accuracy,-0.018877034358047013,-0.04339963833634719,0.007233273056057812,MC worse; CI includes zero
+MC + home prior minus Rolling logistic regression,Brier,0.01272492009551226,0.005252220584308692,0.020277481147160686,MC worse; CI excludes zero
+MC + home prior minus Rolling logistic regression,LogLoss,0.0318969096161037,0.014611549047060786,0.04951697632184591,MC worse; CI excludes zero
+MC + home prior minus Rolling logistic regression,AUC,-0.03791921528565989,-0.06737054654725089,-0.010337353270434564,MC worse; CI excludes zero
+MC + home prior minus Elo-augmented rolling logistic,Accuracy,-0.03346564195298373,-0.05967450271247732,-0.008137432188065064,MC worse; CI excludes zero
+MC + home prior minus Elo-augmented rolling logistic,Brier,0.01943556200831376,0.011817019877066934,0.027112700873446017,MC worse; CI excludes zero
+MC + home prior minus Elo-augmented rolling logistic,LogLoss,0.04672444000978785,0.0285285588988412,0.06539043852521759,MC worse; CI excludes zero
+MC + home prior minus Elo-augmented rolling logistic,AUC,-0.057159200396805436,-0.08265885638761669,-0.030663605804207583,MC worse; CI excludes zero

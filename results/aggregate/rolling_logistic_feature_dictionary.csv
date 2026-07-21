@@ -1,0 +1,22 @@
+RollingFeature,Description
+win_last3_diff,Home-minus-away difference in mean win indicator over the previous 3 games
+pt_diff_last3_diff,Home-minus-away difference in mean point differential over the previous 3 games
+pts_for_last3_diff,Home-minus-away difference in mean points scored over the previous 3 games
+pts_against_last3_diff,Home-minus-away difference in mean points allowed over the previous 3 games
+win_last5_diff,Home-minus-away difference in mean win indicator over the previous 5 games
+pt_diff_last5_diff,Home-minus-away difference in mean point differential over the previous 5 games
+pts_for_last5_diff,Home-minus-away difference in mean points scored over the previous 5 games
+pts_against_last5_diff,Home-minus-away difference in mean points allowed over the previous 5 games
+win_last10_diff,Home-minus-away difference in mean win indicator over the previous 10 games
+pt_diff_last10_diff,Home-minus-away difference in mean point differential over the previous 10 games
+pts_for_last10_diff,Home-minus-away difference in mean points scored over the previous 10 games
+pts_against_last10_diff,Home-minus-away difference in mean points allowed over the previous 10 games
+win_last20_diff,Home-minus-away difference in mean win indicator over the previous 20 games
+pt_diff_last20_diff,Home-minus-away difference in mean point differential over the previous 20 games
+pts_for_last20_diff,Home-minus-away difference in mean points scored over the previous 20 games
+pts_against_last20_diff,Home-minus-away difference in mean points allowed over the previous 20 games
+games_played_diff,Home-minus-away difference in games played before the target game
+win_exp_diff,Home-minus-away difference in expanding pregame win rate
+pt_diff_exp_diff,Home-minus-away difference in expanding pregame point differential
+rest_days_diff,Home-minus-away difference in rest days
+streak_diff,Home-minus-away difference in signed winning/losing streak

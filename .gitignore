@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+.env
+.env.*
+project_secrets.py
+revision_config.local.py
+
+# Private or row-level data
+private_inputs/
+raw_data/
+local_data/
+model/data/
+nba.sql
+nba_test.sql
+schedule.sql
+schedule.csv
+mc_input_*.csv
+mc_predictions_*.csv
+baseline_predictions_*.csv
+*.sqlite
+*.sqlite3
+*.db
+
+# Runtime / generated files
+analysis_outputs/
+output/
+*.log
+*.zip
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+
+# Compiled applications and package caches
+bin/
+obj/
+packages/
+*.exe
+*.dll
